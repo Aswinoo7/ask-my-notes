@@ -1,0 +1,9 @@
+venv/
+node_modules/
+.env
+notes_db/
+backend/.env
+.DS_Store
+__pycache__/
+*.py[cod]
+backend/docs/
